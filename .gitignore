@@ -6,6 +6,7 @@
 
 # System files
 .DS_Store
+preprocess/__init__.pyc
 
 # python venv
 preprocess/venv-holo-bmi
